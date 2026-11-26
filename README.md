@@ -1,8 +1,6 @@
 
 <div align="center">
 
-<img src="assets/foto.jpg" alt="Foto de perfil" width="180"/>
-
 # 👋 ¡Hola! Soy Francisco Daniel Almazan Patlan 
 
 ### 💻 Desarrollador de Software | Full Stack Developer
