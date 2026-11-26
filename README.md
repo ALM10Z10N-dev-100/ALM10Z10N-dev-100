@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="assets/foto.jpg" alt="Foto de TU NOMBRE" width="180" style="border-radius:50%"/>
 
 # 👋 ¡Hola! Soy Francisco Daniel Almazan Patlan 
 
